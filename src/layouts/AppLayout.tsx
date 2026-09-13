@@ -20,7 +20,8 @@ import {
   X,
   Bell,
   User as UserIcon,
-  CheckCircle2
+  CheckCircle2,
+  Database
 } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
 import { clsx, type ClassValue } from 'clsx';
@@ -32,6 +33,7 @@ function cn(...inputs: ClassValue[]) {
 
 const navItems = [
   { icon: LayoutDashboard, label: 'Dashboard', path: '/app' },
+  { icon: Database, label: 'Dataset Classifier', path: '/app/classifier' },
   { icon: BookOpen, label: 'Subjects', path: '/app/subjects' },
   { icon: Calendar, label: 'Study Planner', path: '/app/planner' },
   { icon: UserCheck, label: 'Attendance', path: '/app/attendance' },

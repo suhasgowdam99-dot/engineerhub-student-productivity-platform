@@ -22,6 +22,7 @@ import OpportunitiesPage from './pages/OpportunitiesPage';
 import ResumeBuilderPage from './pages/ResumeBuilderPage';
 import SettingsPage from './pages/SettingsPage';
 import ProfilePage from './pages/ProfilePage';
+import StudyMaterialClassifierPage from './pages/StudyMaterialClassifierPage';
 
 const ProtectedRoute: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { session, loading } = useAuth();
@@ -74,6 +75,7 @@ const App: React.FC = () => {
             }
           >
             <Route index element={<Dashboard />} />
+            <Route path="classifier" element={<StudyMaterialClassifierPage />} />
             <Route path="subjects" element={<SubjectsPage />} />
             <Route path="planner" element={<StudyPlanner />} />
             <Route path="attendance" element={<AttendancePage />} />
